@@ -51,6 +51,7 @@ _MOTOR-MOUNT_
 
 
 **3D DIAGRAMS**
+
 _MAIN BODY_
 
 <img width="1333" height="629" alt="Screenshot 2026-01-18 223247" src="https://github.com/user-attachments/assets/7cc623a0-4b31-4218-8f18-dfeaacda530e" />
@@ -98,6 +99,8 @@ _SHAFT_
 
 **CIRCUIT DIAGRAM**
 
+![WhatsApp Image 2026-01-19 at 1 30 24 AM](https://github.com/user-attachments/assets/d11203fd-f543-4734-83c0-efd7110d7cb7)
+
 
 **FLOWCHART**
 
@@ -105,3 +108,7 @@ _SHAFT_
 
 
 **BILL OF MATERIALS**
+
+![WhatsApp Image 2026-01-19 at 7 17 19 AM](https://github.com/user-attachments/assets/bf4a095f-6669-4814-9ac0-fcc1aa7a3974)
+
+![WhatsApp Image 2026-01-19 at 7 17 19 AM (1)](https://github.com/user-attachments/assets/b8c1f350-3cfa-4b0a-a33d-de2b99b2a230)
